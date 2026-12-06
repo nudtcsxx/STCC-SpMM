@@ -1,0 +1,46 @@
+# Build trees and native artifacts
+build/
+build-*/
+cmake-build-*/
+out/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.ptx
+*.cubin
+*.fatbin
+
+# Local datasets and generated experiment outputs
+local_dataset/
+result/
+results/
+figures/
+*.stcc
+*.smtx
+*.npz
+*.ncu-rep
+*.sqlite
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Editors and local state
+.vscode/
+.idea/
+.omx/
